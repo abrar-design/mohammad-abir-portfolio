@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08080a">
+  <meta name="description" content="Portfolio of Mohammad Abir — video editor, graphic designer and AI automation specialist.">
+  <title>Mohammad Abir — Creative Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#08080a;--panel:#111114;--line:#252529;--text:#f5f5f7;--muted:#a0a0aa;--blue:#7393ff;--radius:20px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+    nav{position:fixed;z-index:20;top:0;left:0;right:0;border-bottom:1px solid rgba(255,255,255,.08);background:rgba(8,8,10,.78);backdrop-filter:blur(18px)}
+    .navin{height:64px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk",sans-serif;font-weight:700}
+    .mark{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:linear-gradient(135deg,#7897ff,#b3a1ff);color:#08080a;font-size:.78rem}
+    .links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:.86rem}
+    .links a:hover{color:var(--text)}
+    .navcta,.button{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-weight:700}
+    .navcta{padding:9px 15px;background:white;color:#08080a;font-size:.82rem}
+    .hero{min-height:760px;height:min(92vh,840px);display:flex;align-items:flex-end;position:relative;overflow:hidden;background:
+      radial-gradient(480px 480px at 82% 24%,rgba(75,105,255,.48),transparent 70%),
+      linear-gradient(145deg,#101019 0%,#08080a 72%)}
+    .hero:after{content:"";position:absolute;width:520px;height:520px;right:-100px;top:-180px;border-radius:50%;border:1px solid rgba(255,255,255,.12);box-shadow:0 0 100px rgba(84,112,255,.18),inset 0 0 100px rgba(84,112,255,.12)}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 0%,transparent 50%)}
+    .heroin{position:relative;z-index:2;padding:90px 0}
+    .pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+    .pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;color:#c4c4cd;font-size:.75rem;background:rgba(255,255,255,.025)}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;margin:0;letter-spacing:-.035em}
+    h1{max-width:900px;font-size:clamp(3rem,7vw,5.8rem);line-height:.98}
+    h1 span{color:#91aaff}
+    .lead{max-width:610px;margin:24px 0 0;color:#babac4;font-size:clamp(1rem,1.7vw,1.18rem);line-height:1.65}
+    .actions{display:flex;gap:12px;margin-top:28px}
+    .button{padding:13px 20px;font-size:.9rem;transition:.2s}
+    .primary{background:#f4f4f6;color:#08080a}
+    .ghost{border:1px solid #3a3a42;color:var(--text)}
+    .button:hover{transform:translateY(-2px)}
+    section{padding:86px 0}
+    .sectionhead{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}
+    .sectionhead h2{font-size:clamp(2rem,4vw,3.2rem)}
+    .tag{display:block;margin-bottom:8px;color:#829fff;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .desc{max-width:420px;color:var(--muted);line-height:1.55}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+    .service b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;margin-bottom:20px;background:rgba(115,147,255,.12);color:#91aaff;font-size:1.25rem}
+    .service h3{font-size:1.12rem;margin-bottom:8px}
+    .service p{margin:0;color:var(--muted);line-height:1.6;font-size:.9rem}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+    .stat{padding:24px;text-align:center;border-left:1px solid var(--line)}
+    .stat:first-child{border-left:0}
+    .stat strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:2.2rem}
+    .stat span{color:var(--muted);font-size:.8rem}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+    .media{position:relative;aspect-ratio:16/10;overflow:hidden;background:
+      linear-gradient(135deg,rgba(115,147,255,.2),transparent),
+      linear-gradient(145deg,#1a1a22,#0c0c10)}
+    .media.tall{aspect-ratio:4/5}
+    .media:after{content:"MA";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(2.5rem,7vw,6rem);color:rgba(255,255,255,.07)}
+    .cardfoot{padding:18px 20px}
+    .cardfoot h3{font-size:1.08rem}
+    .cardfoot p{margin:6px 0 0;color:var(--muted);font-size:.82rem}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .art{min-height:260px;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;display:flex;align-items:end;padding:18px;background:
+      linear-gradient(180deg,transparent 30%,rgba(0,0,0,.72)),
+      linear-gradient(135deg,var(--c1),var(--c2))}
+    .art span{position:relative;font-family:"Space Grotesk",sans-serif;font-size:1.1rem}
+    .art:nth-child(1){grid-column:span 2;min-height:380px}
+    .contact{text-align:center;border-top:1px solid var(--line)}
+    .contact h2{font-size:clamp(2.2rem,5vw,4.2rem);max-width:760px;margin-inline:auto}
+    .contact p{max-width:540px;margin:18px auto 26px;color:var(--muted);line-height:1.6}
+    .contact .actions{justify-content:center}
+    footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:#777781;font-size:.78rem}
+    @media(max-width:780px){
+      .links{display:none}.wrap{width:min(1180px,calc(100% - 32px))}
+      .hero{min-height:680px}.heroin{padding:70px 0}.actions{flex-wrap:wrap}
+      .sectionhead{align-items:start;flex-direction:column}.services{grid-template-columns:1fr}
+      .stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0;border-top:1px solid var(--line)}
+      .stat:nth-child(4){border-top:1px solid var(--line)}
+      .grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}
+      .art:nth-child(1){grid-column:span 2}.sectionhead .desc{max-width:none}
+    }
+  </style>
+</head>
+<body>
+  <nav><div class="wrap navin">
+    <a class="brand" href="#"><span class="mark">MA</span> Mohammad Abir</a>
+    <div class="links"><a href="#video">Video</a><a href="#graphics">Graphics</a><a href="#contact">Contact</a></div>
+    <a class="navcta" href="#contact">Get in touch</a>
+  </div></nav>
+
+  <header class="hero">
+    <div class="wrap heroin">
+      <div class="pills"><span class="pill">Creative Video Editor</span><span class="pill">AI Automation Specialist</span><span class="pill">Graphic Designer</span></div>
+      <h1>Transforming ideas into <span>powerful digital experiences.</span></h1>
+      <p class="lead">I'm Mohammad Abir. I create engaging video content, cinematic visuals, professional graphic designs and AI-powered automated solutions that help brands, businesses and creators bring their ideas to life.</p>
+      <div class="actions"><a class="button primary" href="#video">View the work</a><a class="button ghost" href="https://www.instagram.com/mabirkhn/" target="_blank" rel="noopener">Instagram @mabirkhn</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section><div class="wrap">
+      <div class="sectionhead"><div><span class="tag">What I do</span><h2>Three disciplines, one studio</h2></div><p class="desc">Video, design and automation — handled end to end so a brand only has to make one call.</p></div>
+      <div class="services">
+        <article class="service"><b>▶</b><h3>Video editing</h3><p>Talking-head, podcast and real-estate edits with pacing, captions and motion graphics.</p></article>
+        <article class="service"><b>◆</b><h3>Graphic design</h3><p>Posters, social ads and event keys built for a strong, consistent brand impression.</p></article>
+        <article class="service"><b>✦</b><h3>AI automation</h3><p>AI-assisted pipelines for captioning, asset generation and repeat edit workflows.</p></article>
+      </div>
+    </div></section>
+
+    <div class="wrap stats"><div class="stat"><strong>4</strong><span>Talking-head edits</span></div><div class="stat"><strong>2</strong><span>Real-estate films</span></div><div class="stat"><strong>7</strong><span>Graphic designs</span></div><div class="stat"><strong>3</strong><span>Core disciplines</span></div></div>
+
+    <section id="video"><div class="wrap">
+      <div class="sectionhead"><div><span class="tag">01 — Video</span><h2>Selected video work</h2></div><p class="desc">Talking-head edits and cinematic real-estate films, built around pacing and visual clarity.</p></div>
+      <div class="grid">
+        <article class="card"><div class="media tall"></div><div class="cardfoot"><h3>Marketing funnel breakdown</h3><p>Talking Head · Captions · Motion Graphics</p></div></article>
+        <article class="card"><div class="media tall"></div><div class="cardfoot"><h3>Scale through strategy</h3><p>Talking Head · B-roll · Data Graphics</p></div></article>
+        <article class="card"><div class="media"></div><div class="cardfoot"><h3>Designer's guide to building & renovating</h3><p>Real Estate · Diagram Animation</p></div></article>
+        <article class="card"><div class="media"></div><div class="cardfoot"><h3>Move in sooner than you think</h3><p>Real Estate · Property Walkthrough</p></div></article>
+      </div>
+    </div></section>
+
+    <section id="graphics"><div class="wrap">
+      <div class="sectionhead"><div><span class="tag">02 — Design</span><h2>Graphic design</h2></div><p class="desc">Posters and social artwork for sports, product, business and cultural campaigns.</p></div>
+      <div class="gallery">
+        <div class="art" style="--c1:#193c87;--c2:#0b1020"><span>Sports poster</span></div>
+        <div class="art" style="--c1:#91bc22;--c2:#e1d300"><span>Product ad</span></div>
+        <div class="art" style="--c1:#2d1a55;--c2:#b06ba8"><span>Event key</span></div>
+        <div class="art" style="--c1:#9b6a3c;--c2:#f1c4a0"><span>Pistachio campaign</span></div>
+        <div class="art" style="--c1:#d04b40;--c2:#6d1f3b"><span>Business Strategy</span></div>
+        <div class="art" style="--c1:#0d6d48;--c2:#9abf44"><span>Local product ad</span></div>
+        <div class="art" style="--c1:#263d73;--c2:#b18b55"><span>Business Forum NYC</span></div>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap">
+      <h2>Got a video to cut or a brand to design?</h2>
+      <p>Send over your footage, voiceover or brief — I'll handle the edit, motion graphics or final artwork.</p>
+      <div class="actions"><a class="button primary" href="https://wa.me/8801570201017" target="_blank" rel="noopener">WhatsApp</a><a class="button ghost" href="https://www.instagram.com/mabirkhn/" target="_blank" rel="noopener">Instagram @mabirkhn</a></div>
+    </div></section>
+  </main>
+  <footer>© 2026 Mohammad Abir. All rights reserved.</footer>
+</body>
+</html>
