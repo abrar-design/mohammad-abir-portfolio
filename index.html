@@ -59,20 +59,22 @@
     .stat span{color:var(--muted);font-size:.8rem}
     .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
     .card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
-    .media{position:relative;aspect-ratio:16/10;overflow:hidden;background:
-      linear-gradient(135deg,rgba(115,147,255,.2),transparent),
-      linear-gradient(145deg,#1a1a22,#0c0c10)}
-    .media.tall{aspect-ratio:4/5}
-    .media:after{content:"MA";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(2.5rem,7vw,6rem);color:rgba(255,255,255,.07)}
+    .media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#101014}
+    .media.tall{aspect-ratio:9/16;max-height:520px}
+    .media video{width:100%;height:100%;object-fit:cover;display:block}
     .cardfoot{padding:18px 20px}
     .cardfoot h3{font-size:1.08rem}
     .cardfoot p{margin:6px 0 0;color:var(--muted);font-size:.82rem}
     .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-    .art{min-height:260px;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;display:flex;align-items:end;padding:18px;background:
-      linear-gradient(180deg,transparent 30%,rgba(0,0,0,.72)),
-      linear-gradient(135deg,var(--c1),var(--c2))}
-    .art span{position:relative;font-family:"Space Grotesk",sans-serif;font-size:1.1rem}
+    .art{min-height:260px;border:1px solid var(--line);border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;background:#111114}
+    .art img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s}
+    .art:hover img{transform:scale(1.025)}
+    .art span{position:absolute;left:14px;bottom:14px;padding:7px 10px;border-radius:999px;background:rgba(8,8,10,.78);font-size:.78rem;backdrop-filter:blur(8px)}
     .art:nth-child(1){grid-column:span 2;min-height:380px}
+    .lightbox{position:fixed;z-index:50;inset:0;display:grid;place-items:center;padding:24px;background:rgba(4,4,6,.94);opacity:0;pointer-events:none;transition:.2s}
+    .lightbox.open{opacity:1;pointer-events:auto}
+    .lightbox img{max-width:min(92vw,980px);max-height:86vh;border-radius:12px}
+    .lightbox button{position:absolute;right:20px;top:20px;width:44px;height:44px;border:1px solid #4a4a52;border-radius:50%;background:rgba(255,255,255,.08);color:white;cursor:pointer;font-size:1.1rem}
     .contact{text-align:center;border-top:1px solid var(--line)}
     .contact h2{font-size:clamp(2.2rem,5vw,4.2rem);max-width:760px;margin-inline:auto}
     .contact p{max-width:540px;margin:18px auto 26px;color:var(--muted);line-height:1.6}
@@ -120,23 +122,25 @@
     <section id="video"><div class="wrap">
       <div class="sectionhead"><div><span class="tag">01 — Video</span><h2>Selected video work</h2></div><p class="desc">Talking-head edits and cinematic real-estate films, built around pacing and visual clarity.</p></div>
       <div class="grid">
-        <article class="card"><div class="media tall"></div><div class="cardfoot"><h3>Marketing funnel breakdown</h3><p>Talking Head · Captions · Motion Graphics</p></div></article>
-        <article class="card"><div class="media tall"></div><div class="cardfoot"><h3>Scale through strategy</h3><p>Talking Head · B-roll · Data Graphics</p></div></article>
-        <article class="card"><div class="media"></div><div class="cardfoot"><h3>Designer's guide to building & renovating</h3><p>Real Estate · Diagram Animation</p></div></article>
-        <article class="card"><div class="media"></div><div class="cardfoot"><h3>Move in sooner than you think</h3><p>Real Estate · Property Walkthrough</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-1.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 01</h3><p>Social video · Motion Design</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-2.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 02</h3><p>Talking Head · Kinetic Captions</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-3.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 03</h3><p>Social Video · Visual Rhythm</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-4.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 04</h3><p>Talking Head · Motion Graphics</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-5.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 05</h3><p>Social Video · Cinematic Cut</p></div></article>
+        <article class="card"><div class="media tall"><video controls playsinline preload="metadata"><source src="media/videos/video-6.mp4" type="video/mp4"></video></div><div class="cardfoot"><h3>Creative video edit 06</h3><p>Short-form · Final Delivery</p></div></article>
       </div>
     </div></section>
 
     <section id="graphics"><div class="wrap">
       <div class="sectionhead"><div><span class="tag">02 — Design</span><h2>Graphic design</h2></div><p class="desc">Posters and social artwork for sports, product, business and cultural campaigns.</p></div>
       <div class="gallery">
-        <div class="art" style="--c1:#193c87;--c2:#0b1020"><span>Sports poster</span></div>
-        <div class="art" style="--c1:#91bc22;--c2:#e1d300"><span>Product ad</span></div>
-        <div class="art" style="--c1:#2d1a55;--c2:#b06ba8"><span>Event key</span></div>
-        <div class="art" style="--c1:#9b6a3c;--c2:#f1c4a0"><span>Pistachio campaign</span></div>
-        <div class="art" style="--c1:#d04b40;--c2:#6d1f3b"><span>Business Strategy</span></div>
-        <div class="art" style="--c1:#0d6d48;--c2:#9abf44"><span>Local product ad</span></div>
-        <div class="art" style="--c1:#263d73;--c2:#b18b55"><span>Business Forum NYC</span></div>
+        <div class="art" data-full="media/artwork/jayden-carter.png"><img src="media/artwork/jayden-carter.png" alt="Jayden Carter sports poster" loading="lazy"><span>Sports poster</span></div>
+        <div class="art" data-full="media/artwork/lemon-lime.png"><img src="media/artwork/lemon-lime.png" alt="Lemon Lime product advertisement" loading="lazy"><span>Product ad</span></div>
+        <div class="art" data-full="media/artwork/designing-heritage.png"><img src="media/artwork/designing-heritage.png" alt="Designing Timeless Heritage event poster" loading="lazy"><span>Event key</span></div>
+        <div class="art" data-full="media/artwork/pistachio.png"><img src="media/artwork/pistachio.png" alt="Pistachio ice cream advertisement" loading="lazy"><span>Pistachio campaign</span></div>
+        <div class="art" data-full="media/artwork/business-strategy.png"><img src="media/artwork/business-strategy.png" alt="Business Strategy event poster" loading="lazy"><span>Business Strategy</span></div>
+        <div class="art" data-full="media/artwork/green-mango.jpg"><img src="media/artwork/green-mango.jpg" alt="Green mango Bangla product poster" loading="lazy"><span>Local product ad</span></div>
+        <div class="art" data-full="media/artwork/business-forum.jpg"><img src="media/artwork/business-forum.jpg" alt="Business Forum New York poster" loading="lazy"><span>Business Forum NYC</span></div>
       </div>
     </div></section>
 
@@ -147,5 +151,28 @@
     </div></section>
   </main>
   <footer>© 2026 Mohammad Abir. All rights reserved.</footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="lightboxClose" aria-label="Close artwork preview">×</button><img id="lightboxImage" src="" alt=""></div>
+  <script>
+    (function(){
+      var lightbox=document.getElementById('lightbox');
+      var image=document.getElementById('lightboxImage');
+      document.querySelectorAll('[data-full]').forEach(function(card){
+        card.addEventListener('click',function(){
+          image.src=card.dataset.full;
+          image.alt=card.querySelector('img').alt;
+          lightbox.classList.add('open');
+          lightbox.setAttribute('aria-hidden','false');
+        });
+      });
+      function closeLightbox(){
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden','true');
+        image.src='';
+      }
+      document.getElementById('lightboxClose').addEventListener('click',closeLightbox);
+      lightbox.addEventListener('click',function(event){if(event.target===lightbox)closeLightbox();});
+      document.addEventListener('keydown',function(event){if(event.key==='Escape')closeLightbox();});
+    })();
+  </script>
 </body>
 </html>
